@@ -1,0 +1,24 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Local Login</title>
+</head>
+<body>
+    <h2>Login Page</h2>
+
+    <input id="username" type="text" placeholder="Username">
+
+    <input id="password" type="password" placeholder="Password">
+
+    <button id="login"
+        onclick="document.getElementById('message').innerText =
+        (document.getElementById('username').value === 'Shravya' &&
+         document.getElementById('password').value === '12345')
+        ? 'Login Successful' : 'Invalid Login';">
+        Login
+    </button>
+
+    <p id="message"></p>
+</body>
+</html>
